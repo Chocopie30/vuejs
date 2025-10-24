@@ -1,26 +1,45 @@
-<script setup>
-import { RouterLink, RouterView } from 'vue-router'
-import HelloWorld from './components/HelloWorld.vue'
-</script>
+<script setup></script>
 
 <template>
   <header>
-    <img alt="Vue logo" class="logo" src="@/assets/logo.svg" width="125" height="125" />
-
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-
-      <nav>
-        <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
-      </nav>
-    </div>
+    <h1>Vue 라우터 샘플</h1>
   </header>
-
-  <RouterView />
+  <main>
+    <RouterView />
+  </main>
 </template>
 
 <style scoped>
+main {
+  border: blue 1px solid;
+  padding: 10px;
+}
+
+#breadcrums ul li {
+  display: inline;
+  list-style: none;
+}
+
+#breadcrums {
+  margin-left: 0px;
+}
+
+#breadcrums ul {
+  padding-left: 0px;
+}
+
+#breadcrums ul .current {
+  color: red;
+}
+
+#breadcrums ul li:before {
+  content: ' > ';
+}
+
+#breadcrums ul li:first-child:before {
+  content: none;
+}
+
 header {
   line-height: 1.5;
   max-height: 100vh;
